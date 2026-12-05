@@ -1,0 +1,23 @@
+# Наблюдения по рынку Боливии → общий банк TraderGo Intelligence (app.tgaweb.com, раздел «Находки»).
+# При изменении log.md или reports/ и раз в сутки после ежедневного отчёта (11:00 Asia/Saigon = 04:00 UTC).
+# Без секрета TGI_HUB_KEY ничего не отправляет.
+name: Находки → TraderGo Intelligence
+on:
+  push:
+    branches: [main]
+    paths: ["log.md", "reports/**", "scripts/tgi_findings.py"]
+  schedule:
+    - cron: "37 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Отправить находки
+        env:
+          TGI_HUB_KEY: ${{ secrets.TGI_HUB_KEY }}
+        run: python3 scripts/tgi_findings.py --post
