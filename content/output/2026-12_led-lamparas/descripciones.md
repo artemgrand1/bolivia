@@ -1,8 +1,6 @@
-# 60 роликов: заголовки, описания, график
+# 60 роликов: заголовки и описания
 
-Публикация: 2 ролика в день, 12:00 и 19:00 по Боливии. `[NÚMERO]` заменить на номер WhatsApp.
-
-## 01 · 08.12.2026 12:00 · боли 1, 6
+## 01 · боли 1, 6
 
 **Заголовок:** ¿Tus focos LED se queman en 3 meses?
 
@@ -16,12 +14,12 @@ Tu cliente vuelve con el foco quemado y pierdes la venta y la confianza. Esta l�
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 02 · 08.12.2026 19:00 · боли 60, 69
+## 02 · боли 60, 69
 
 **Заголовок:** Cómprala a 25 Bs. Véndela a 40 Bs.
 
@@ -35,12 +33,12 @@ Margen de hasta 15 Bs por unidad en un producto que se explica solo: se enciende
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 03 · 09.12.2026 12:00 · боли 23, 24
+## 03 · боли 23, 24
 
 **Заголовок:** Sin dólares para importar?
 
@@ -54,12 +52,12 @@ Conseguir dólares para pagar a China es cada vez más difícil y caro. Con noso
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 04 · 09.12.2026 19:00 · боли 47, 50
+## 04 · боли 47, 50
 
 **Заголовок:** Tu carga de China tarda 3 meses?
 
@@ -73,12 +71,12 @@ Mientras esperas el contenedor, tu competencia vende. Tenemos stock en Santa Cru
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 05 · 10.12.2026 12:00 · боли 89
+## 05 · боли 89
 
 **Заголовок:** El producto que se vende solo
 
@@ -92,12 +90,12 @@ Tu vendedor no tiene que explicar nada: pasa la mano y la lámpara se enciende. 
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 06 · 10.12.2026 19:00 · боли 84, 89
+## 06 · боли 84, 89
 
 **Заголовок:** Sin electricista. Sin taladro.
 
@@ -111,12 +109,12 @@ Se pega con imán y adhesivo 3M en segundos. Tus clientes la instalan solos, sin
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 07 · 11.12.2026 12:00 · боли 11, 76
+## 07 · боли 11, 76
 
 **Заголовок:** ¿Cortes de luz? Esto se agota
 
@@ -130,12 +128,12 @@ Con cada corte de luz la gente busca iluminación con batería. Ten stock antes 
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 08 · 11.12.2026 19:00 · боли 37, 77
+## 08 · боли 37, 77
 
 **Заголовок:** No necesitas un contenedor para empezar
 
@@ -149,12 +147,12 @@ Pedido mínimo de solo 20 unidades. Prueba el producto en tu tienda sin arriesga
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 09 · 12.12.2026 12:00 · боли 25, 26, 64
+## 09 · боли 25, 26, 64
 
 **Заголовок:** El tipo de cambio se comió tu margen?
 
@@ -168,12 +166,12 @@ Cuando importas, el dólar sube mientras la carga viaja. Aquí el precio por may
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 10 · 12.12.2026 19:00 · боли 76
+## 10 · боли 76
 
 **Заголовок:** Regalo de Navidad que tus clientes buscan
 
@@ -187,12 +185,12 @@ Regalo de Navidad que tus clientes buscan
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 11 · 13.12.2026 12:00 · боли 75
+## 11 · боли 75
 
 **Заголовок:** Tus clientes la piden. ¿La tienes?
 
@@ -206,12 +204,12 @@ Si no la tienes en tu tienda, tu cliente se va al puesto de al lado. Agrega un p
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 12 · 13.12.2026 19:00 · боли 61, 93
+## 12 · боли 61, 93
 
 **Заголовок:** El foco barato te cuesta clientes
 
@@ -225,12 +223,12 @@ Un producto que falla te devuelve reclamos y te quita clientes. Vende algo prác
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 13 · 14.12.2026 12:00 · боли 89
+## 13 · боли 89
 
 **Заголовок:** Se enciende sola cuando pasas
 
@@ -244,12 +242,12 @@ Sensor de movimiento de 3 metros y 120°. Se enciende al pasar y se apaga sola. 
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 14 · 14.12.2026 19:00 · боли 8, 35, 42
+## 14 · боли 8, 35, 42
 
 **Заголовок:** ¿Compraste en Alibaba y te llegó otra cosa?
 
@@ -263,12 +261,12 @@ Comprar a ciegas a un proveedor desconocido es un riesgo. Aquí ves el producto,
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 15 · 15.12.2026 12:00 · боли 71
+## 15 · боли 71
 
 **Заголовок:** Cocina oscura? Tus clientes la quieren
 
@@ -282,12 +280,12 @@ Debajo del mueble de cocina, sobre la mesada, en la campana: 50 cm de luz donde 
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 16 · 15.12.2026 19:00 · боли 97
+## 16 · боли 97
 
 **Заголовок:** Caja en español: tu cliente confía
 
@@ -301,12 +299,12 @@ Cada lámpara viene en su caja con etiqueta en español. Se ve profesional en tu
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 17 · 16.12.2026 12:00 · боли 60, 70
+## 17 · боли 60, 70
 
 **Заголовок:** Gana hasta 15 Bs por cada lámpara
 
@@ -320,12 +318,12 @@ Precio por mayor desde 25 Bs, precio sugerido al público 40 Bs. Un margen que p
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 18 · 16.12.2026 19:00 · боли 39, 46
+## 18 · боли 39, 46
 
 **Заголовок:** Tu proveedor chino desapareció?
 
@@ -339,12 +337,12 @@ Pagar por adelantado a alguien que no conoces sale caro. Compra en Bolivia, a un
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 19 · 17.12.2026 12:00 · боли 71, 83
+## 19 · боли 71, 83
 
 **Заголовок:** Pasillo, closet, escalera: 3 ventas
 
@@ -358,12 +356,12 @@ Una casa necesita varias. Tus clientes no compran una: compran para cada rincón
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 20 · 17.12.2026 19:00 · боли 22, 89
+## 20 · боли 22, 89
 
 **Заголовок:** Se carga como tu celular
 
@@ -377,12 +375,12 @@ Cable USB-C incluido. Se carga desde el cargador del celular, una laptop o un po
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 21 · 18.12.2026 12:00 · боли 75, 83
+## 21 · боли 75, 83
 
 **Заголовок:** Ferreterías: esto les falta
 
@@ -396,12 +394,12 @@ Un producto de alta rotación que no ocupa espacio y se vende con una demostraci
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 22 · 18.12.2026 19:00 · боли 89
+## 22 · боли 89
 
 **Заголовок:** 4 modos de luz con un solo botón
 
@@ -415,12 +413,12 @@ Luz constante, sensor de noche, sensor todo el día y apagado. Fácil de explica
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 23 · 19.12.2026 12:00 · боли 76
+## 23 · боли 76
 
 **Заголовок:** Navidad: el regalo que sí se usa
 
@@ -434,12 +432,12 @@ Faltan pocos días para Navidad. Asegura tus unidades ahora y vende el regalo pr
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 24 · 19.12.2026 19:00 · боли 9, 12
+## 24 · боли 9, 12
 
 **Заголовок:** Pruébala antes de comprar por mayor
 
@@ -453,12 +451,12 @@ Compra una unidad a 40 Bs, pruébala en tu casa y, si te convence, haz tu pedido
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 25 · 20.12.2026 12:00 · боли 25, 31
+## 25 · боли 25, 31
 
 **Заголовок:** Precio fijo en bolivianos
 
@@ -472,12 +470,12 @@ Sin sorpresas por el dólar: precio por mayor en bolivianos y pago con QR.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 26 · 20.12.2026 19:00 · боли 75, 57
+## 26 · боли 75, 57
 
 **Заголовок:** 2.000 unidades en Santa Cruz
 
@@ -491,12 +489,12 @@ Stock disponible en Santa Cruz. Pide hoy y recibe sin esperar importación.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 27 · 21.12.2026 12:00 · боли 24
+## 27 · боли 24
 
 **Заголовок:** Ahorra luz: se apaga sola
 
@@ -510,12 +508,12 @@ Solo 2 W y se apaga cuando no hay nadie. Tus clientes ahorran y tú vendes un pr
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 28 · 21.12.2026 19:00 · боли 83, 88
+## 28 · боли 83, 88
 
 **Заголовок:** Para negocios: baños y depósitos
 
@@ -529,12 +527,12 @@ Restaurantes, tiendas y oficinas: luz automática en baños, depósitos y pasill
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 29 · 22.12.2026 12:00 · боли 72, 73
+## 29 · боли 72, 73
 
 **Заголовок:** Producto nuevo sin riesgo
 
@@ -548,12 +546,12 @@ Agrega un producto a tu tienda con solo 20 unidades y descubre cuánto rota ante
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 30 · 22.12.2026 19:00 · боли 60, 70
+## 30 · боли 60, 70
 
 **Заголовок:** ¿Cuánto ganas con 100 lámparas?
 
@@ -567,12 +565,12 @@ Compra 100 a 27 Bs, vende a 40 Bs: 1.300 Bs de ganancia con un solo producto.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 31 · 23.12.2026 12:00 · боли 71
+## 31 · боли 71
 
 **Заголовок:** Closet oscuro? 2 imanes y listo
 
@@ -586,12 +584,12 @@ Se pega con imán y se quita para cargar. Sin perforar paredes ni muebles.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 32 · 23.12.2026 19:00 · боли 89, 99
+## 32 · боли 89, 99
 
 **Заголовок:** Vende en la feria con demostración
 
@@ -605,12 +603,12 @@ Pon una lámpara en tu puesto, pasa la mano y mira cómo la gente se acerca. El 
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 33 · 24.12.2026 12:00 · боли 72
+## 33 · боли 72
 
 **Заголовок:** Tu stock no rota? Prueba esto
 
@@ -624,12 +622,12 @@ Si tienes mercadería parada, agrega un producto que se mueve. Pedido desde 20 u
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 34 · 24.12.2026 19:00 · боли 1, 6
+## 34 · боли 1, 6
 
 **Заголовок:** Sin rosca, sin socket: no se quema
 
@@ -643,12 +641,12 @@ No va al enchufe ni a la red: funciona con batería y se carga por USB-C. Menos 
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 35 · 25.12.2026 12:00 · боли 89
+## 35 · боли 89
 
 **Заголовок:** Luz para abuelitos de noche
 
@@ -662,12 +660,12 @@ Se enciende sola cuando se levantan de noche. Un argumento de venta que toca el 
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 36 · 25.12.2026 19:00 · боли 60, 63
+## 36 · боли 60, 63
 
 **Заголовок:** Precio por mayor desde 25 Bs
 
@@ -681,12 +679,12 @@ Precio por mayor desde 25 Bs
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 37 · 26.12.2026 12:00 · боли 83
+## 37 · боли 83
 
 **Заголовок:** Tienda de celulares? Suma esto
 
@@ -700,12 +698,12 @@ Se carga por USB-C como un accesorio más. Perfecta para vender junto a cargador
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 38 · 26.12.2026 19:00 · боли 99, 100
+## 38 · боли 99, 100
 
 **Заголовок:** Para tu tienda en TikTok y Marketplace
 
@@ -719,12 +717,12 @@ Producto visual que se luce en video: pasa la mano y se enciende. Ideal para ven
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 39 · 27.12.2026 12:00 · боли 27, 28
+## 39 · боли 27, 28
 
 **Заголовок:** Pago con QR. Sin complicaciones.
 
@@ -738,12 +736,12 @@ Olvídate de transferencias al exterior: pagas en Bolivia, con QR y en boliviano
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 40 · 27.12.2026 19:00 · боли 71
+## 40 · боли 71
 
 **Заголовок:** 50 cm de luz donde la necesitas
 
@@ -757,12 +755,12 @@ Armario, estante, cocina o escalera: una barra de 50 cm que ilumina todo el espa
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 41 · 28.12.2026 12:00 · боли 89
+## 41 · боли 89
 
 **Заголовок:** Se pega al metal en segundos
 
@@ -776,12 +774,12 @@ Base magnética: se pega a cualquier superficie de metal. Ideal para garajes, ta
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 42 · 28.12.2026 19:00 · боли 67
+## 42 · боли 67
 
 **Заголовок:** Tu competencia ya la vende?
 
@@ -795,12 +793,12 @@ Los productos que se mueven no esperan. Asegura tu precio por mayor antes que tu
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 43 · 29.12.2026 12:00 · боли 89
+## 43 · боли 89
 
 **Заголовок:** Sin cables a la vista
 
@@ -814,12 +812,12 @@ Batería integrada: la lámpara queda limpia y ordenada, sin cables ni enchufes 
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 44 · 29.12.2026 19:00 · боли 89
+## 44 · боли 89
 
 **Заголовок:** Cuarto de niños: luz que se enciende sola
 
@@ -833,12 +831,12 @@ Luz suave de noche, sin buscar el interruptor. Un producto que las mamás compra
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 45 · 30.12.2026 12:00 · боли 87
+## 45 · боли 87
 
 **Заголовок:** Fácil de enviar a provincias
 
@@ -852,12 +850,12 @@ Caja delgada y liviana: fácil de mandar por encomienda a otros departamentos.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 46 · 30.12.2026 19:00 · боли 76
+## 46 · боли 76
 
 **Заголовок:** Fin de año: vende más en enero
 
@@ -871,12 +869,12 @@ Muchos aprovechan el fin de año para renovar la casa. Prepara tu stock para ene
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 47 · 31.12.2026 12:00 · боли 5
+## 47 · боли 5
 
 **Заголовок:** Luz blanca 6500K: se ve moderno
 
@@ -890,12 +888,12 @@ Luz blanca y uniforme, sin parpadeos. Se ve moderno en cualquier casa u oficina.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 48 · 31.12.2026 19:00 · боли 99, 100
+## 48 · боли 99, 100
 
 **Заголовок:** Video para tu estado de WhatsApp
 
@@ -909,12 +907,12 @@ Este video también te sirve para vender: compártelo en tu estado y en tus grup
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 49 · 01.01.2027 12:00 · боли 71
+## 49 · боли 71
 
 **Заголовок:** Escritorio y estudio: luz al instante
 
@@ -928,12 +926,12 @@ Con modo de luz constante y brillo regulable. Ideal para escritorio, estudio y o
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 50 · 01.01.2027 19:00 · боли 86
+## 50 · боли 86
 
 **Заголовок:** Pedido por WhatsApp en minutos
 
@@ -947,12 +945,12 @@ Escríbenos, elige cantidad, paga con QR y coordina la entrega. Así de simple.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 51 · 02.01.2027 12:00 · боли 73
+## 51 · боли 73
 
 **Заголовок:** Año nuevo, producto nuevo
 
@@ -966,12 +964,12 @@ Empieza 2027 con un producto que se vende solo. Pedido mínimo 20 unidades.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 52 · 02.01.2027 19:00 · боли 11
+## 52 · боли 11
 
 **Заголовок:** Con batería: funciona sin luz
 
@@ -985,12 +983,12 @@ Cuando se corta la luz, sigue funcionando con su batería. Un argumento que vend
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 53 · 03.01.2027 12:00 · боли 91, 93
+## 53 · боли 91, 93
 
 **Заголовок:** ¿Reclamos por productos fallados?
 
@@ -1004,12 +1002,12 @@ Antes de comprar por mayor, pide una unidad, pruébala y compruébalo tú mismo.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 54 · 03.01.2027 19:00 · боли 83, 90
+## 54 · боли 83, 90
 
 **Заголовок:** Revendedor: esto es para ti
 
@@ -1023,12 +1021,12 @@ Precio por mayor, stock en Santa Cruz y un producto que se vende con una demostr
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 55 · 04.01.2027 12:00 · боли 89
+## 55 · боли 89
 
 **Заголовок:** Lo instalas en 5 segundos
 
@@ -1042,12 +1040,12 @@ Pegas la placa, acercas la lámpara y listo. Sin herramientas y sin perforar.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 56 · 04.01.2027 19:00 · боли 88
+## 56 · боли 88
 
 **Заголовок:** Restaurantes y tiendas: baños con luz
 
@@ -1061,12 +1059,12 @@ Luz automática en baños y pasillos sin llamar al electricista. Se enciende sol
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 57 · 05.01.2027 12:00 · боли 89
+## 57 · боли 89
 
 **Заголовок:** Garaje y taller: luz sin cables
 
@@ -1080,12 +1078,12 @@ Se pega al metal con su imán. Luz donde no hay enchufe.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 58 · 05.01.2027 19:00 · боли 60
+## 58 · боли 60
 
 **Заголовок:** Empieza 2027 con un buen margen
 
@@ -1099,12 +1097,12 @@ Compra desde 25 Bs, vende a 40 Bs. Un producto simple para empezar el año vendi
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 59 · 06.01.2027 12:00 · боли 89
+## 59 · боли 89
 
 **Заголовок:** Lo que más preguntan tus clientes
 
@@ -1118,12 +1116,12 @@ Lo que más preguntan tus clientes
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
 
-## 60 · 06.01.2027 19:00 · боли 60
+## 60 · боли 60
 
 **Заголовок:** Precio mayorista: escríbenos hoy
 
@@ -1137,7 +1135,7 @@ Desde 25 Bs por unidad, pedido mínimo 20. Stock en Santa Cruz y pago con QR.
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs
 🏷️ Precio sugerido al público: 40 Bs
 📦 Pedido mínimo 20 unidades · Stock en Santa Cruz · Pago con QR
-📲 Escríbenos por WhatsApp: [NÚMERO] · led.tgaweb.com
+📩 Escríbenos por mensaje privado
 
 #Bolivia #SantaCruz #VentaPorMayor #Mayorista #Emprendedores #LamparaLED #SensorDeMovimiento #Solidora
 ```
