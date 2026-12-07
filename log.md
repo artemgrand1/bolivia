@@ -14,3 +14,8 @@
 - panel solar ~640, в основном глобальный шум; местный Campo Solar Bolivia.
 - Топливо: заморозка цен DS 5652 до ~января 2027; «gasolina» 500+ в трендах.
 - HK Registration: на вопрос в WhatsApp пока только автоответ.
+
+## 2026-12-07
+- repuestos chinos ~15 (CTR LATAM), kit solar ~90 (Campo Solar Bs1 300/3 700, Eco-Solar), sublimación ~170 (CN фабрики DTF).
+- Курс Bs 11,91 / параллельный 12,04; дизель Bs 20,57 (поправка к 12-06).
+- Новые гипотезы: запчасти для китайских авто, расходники DTF.
