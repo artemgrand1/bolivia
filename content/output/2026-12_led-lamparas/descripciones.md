@@ -21,10 +21,10 @@ Tu cliente vuelve con el foco quemado y pierdes la venta y la confianza. Esta l�
 
 ## 02 · боли 60, 69
 
-**Заголовок:** Cómprala a 25 Bs. Véndela a 40 Bs.
+**Заголовок:** Cómprala barato. Véndela rápido.
 
 ```
-Cómprala a 25 Bs. Véndela a 40 Bs.
+Cómprala barato. Véndela rápido.
 
 Margen de hasta 15 Bs por unidad en un producto que se explica solo: se enciende cuando pasas.
 
@@ -306,10 +306,10 @@ Cada lámpara viene en su caja con etiqueta en español. Se ve profesional en tu
 
 ## 17 · боли 60, 70
 
-**Заголовок:** Gana hasta 15 Bs por cada lámpara
+**Заголовок:** Gana más por cada lámpara
 
 ```
-Gana hasta 15 Bs por cada lámpara
+Gana más por cada lámpara
 
 Precio por mayor desde 25 Bs, precio sugerido al público 40 Bs. Un margen que pocos productos dan.
 
@@ -667,10 +667,10 @@ Se enciende sola cuando se levantan de noche. Un argumento de venta que toca el 
 
 ## 36 · боли 60, 63
 
-**Заголовок:** Precio por mayor desde 25 Bs
+**Заголовок:** Precio por mayor: lee la descripción
 
 ```
-Precio por mayor desde 25 Bs
+Precio por mayor: lee la descripción
 
 20–49 u.: 28 Bs · 50–199 u.: 27 Bs · 200–499 u.: 26 Bs · 500+ u.: 25 Bs.
 
@@ -895,12 +895,12 @@ Luz blanca y uniforme, sin parpadeos. Se ve moderno en cualquier casa u oficina.
 
 ## 48 · боли 99, 100
 
-**Заголовок:** Video para tu estado de WhatsApp
+**Заголовок:** Este video también vende por ti
 
 ```
-Video para tu estado de WhatsApp
+Este video también vende por ti
 
-Este video también te sirve para vender: compártelo en tu estado y en tus grupos.
+Este video también te sirve para vender: compártelo en tus estados y en tus grupos.
 
 ✅ Lámpara LED de 50 cm con sensor de movimiento (3 m, 120°)
 ✅ Batería recargable USB-C · 4 modos · imán + adhesivo 3M
@@ -933,10 +933,10 @@ Con modo de luz constante y brillo regulable. Ideal para escritorio, estudio y o
 
 ## 50 · боли 86
 
-**Заголовок:** Pedido por WhatsApp en minutos
+**Заголовок:** Haz tu pedido en minutos
 
 ```
-Pedido por WhatsApp en minutos
+Haz tu pedido en minutos
 
 Escríbenos, elige cantidad, paga con QR y coordina la entrega. Así de simple.
 
