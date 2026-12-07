@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, datetime, csv, os
-items = json.load(open("/tmp/lamps/copy.json"))
-OUT = "/tmp/lamps/out"
+items = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "copy.json")))
+OUT = os.environ.get("OUT", "/tmp/lamps/out")
 COMMON = """✅ Lámpara LED de 50 cm con sensor de movimiento (3 m, 120°)
 ✅ Batería recargable USB-C · 4 modos · imán + adhesivo 3M
 💰 Por mayor: 20–49 u. 28 Bs · 50–199 u. 27 Bs · 200–499 u. 26 Bs · 500+ u. 25 Bs

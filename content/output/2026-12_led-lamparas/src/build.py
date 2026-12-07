@@ -7,10 +7,10 @@ W, H = 1080, 1920
 CW, CH = 940, 1150          # media card
 CX, CY = 70, 560
 FPS, SHOT = 30, 3.0
-SRC = "/mnt/user-data/uploads"
+SRC = os.environ.get("SRC", "/mnt/user-data/uploads")
 DEMO = f"{SRC}/832ca59a-solidora-lamp-demo.mp4"
-WORK = "/tmp/lamps/work"
-OUT = "/tmp/lamps/out"
+WORK = os.environ.get("WORK", "/tmp/lamps/work")
+OUT = os.environ.get("OUT", "/tmp/lamps/out")
 BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 XBOLD = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 SEMI = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
@@ -170,7 +170,7 @@ def build(i, item, music=None):
     return out
 
 if __name__ == "__main__":
-    items = json.load(open("/tmp/lamps/copy.json"))
+    items = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "copy.json")))
     make_static(); make_shots()
     music = None
     if os.environ.get("MUSIC"):
