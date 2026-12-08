@@ -19,3 +19,9 @@
 - repuestos chinos ~15 (CTR LATAM), kit solar ~90 (Campo Solar Bs1 300/3 700, Eco-Solar), sublimación ~170 (CN фабрики DTF).
 - Курс Bs 11,91 / параллельный 12,04; дизель Bs 20,57 (поправка к 12-06).
 - Новые гипотезы: запчасти для китайских авто, расходники DTF.
+
+## 2026-12-08
+- empresa hong kong ~160 (+30 с 5 дек., новая пачка HK Registration 5 дек.: QC/аудит, Парагвай). ceramica ~70 (шум), equipos restaurante ~20 (Equipexitos, Ventus), luces led por mayor ~51 (сезон).
+- Китайские фабрики рекламируются напрямую (Medsinglong, Guangzhou Cheng Wen).
+- Trends RSS — старый кэш. Блокады 30.11–02.12, режим исключения до 17.12.
+- Новая гипотеза: пакет «HK-компания + проверка фабрики».
