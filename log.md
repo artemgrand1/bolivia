@@ -25,3 +25,8 @@
 - Китайские фабрики рекламируются напрямую (Medsinglong, Guangzhou Cheng Wen).
 - Trends RSS — старый кэш. Блокады 30.11–02.12, режим исключения до 17.12.
 - Новая гипотеза: пакет «HK-компания + проверка фабрики».
+
+## 2026-12-09
+- juguetes por mayor ~19 (B2B: Pronto/Ghiraff, Mi Mundo Pequeño, Importadora Destino). maquillaje ~120 и herramientas ~72 — шум.
+- Дизель Bs 18,86 (DS 5716 остаётся). Trends RSS снова свежий.
+- Новая гипотеза: товары для малышей оптом под своей маркой.
