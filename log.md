@@ -30,3 +30,8 @@
 - juguetes por mayor ~19 (B2B: Pronto/Ghiraff, Mi Mundo Pequeño, Importadora Destino). maquillaje ~120 и herramientas ~72 — шум.
 - Дизель Bs 18,86 (DS 5716 остаётся). Trends RSS снова свежий.
 - Новая гипотеза: товары для малышей оптом под своей маркой.
+
+## 2026-12-10
+- empresa hong kong ~160 (стабильно). ropa por mayor ~51 (Heisol — выкуп SHEIN). pedidos de china ~19 (китайские экспортёры ищут дистрибьюторов; Monkey Box — выкуп из США).
+- Дизель Bs 18,55 с 4.12; соглашение Ла-Пас Bs 17,95 на 3 мес.
+- Новая гипотеза: выкуп и доставка из Китая под ключ.
