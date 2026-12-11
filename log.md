@@ -35,3 +35,7 @@
 - empresa hong kong ~160 (стабильно). ropa por mayor ~51 (Heisol — выкуп SHEIN). pedidos de china ~19 (китайские экспортёры ищут дистрибьюторов; Monkey Box — выкуп из США).
 - Дизель Bs 18,55 с 4.12; соглашение Ла-Пас Bs 17,95 на 3 мес.
 - Новая гипотеза: выкуп и доставка из Китая под ключ.
+
+## 2026-12-11
+- Поправка: выкуп из Китая занят (traer de china ~61: Siron, SII, Chilat с минимумом 6 000 USD). Пробел — быстрая авиадоставка малых заказов.
+- insumos odontologicos ~4 (мало игроков). Trends: tipo de cambio flexible.
